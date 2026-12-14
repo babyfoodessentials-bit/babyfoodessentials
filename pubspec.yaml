@@ -1,0 +1,60 @@
+name: baby_food_essentials
+description: A new Flutter project.
+publish_to: "none"
+version: 1.0.0+7
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_markdown: ^0.6.14
+  cupertino_icons: ^1.0.2
+  firebase_core:
+  cloud_firestore:
+  shared_preferences: ^2.5.4
+  url_launcher: ^6.2.5
+  google_fonts: ^6.1.0
+  fl_chart: ^0.66.0
+  purchases_flutter: ^9.11.0
+  connectivity_plus: ^6.0.0 # لمراقبة الإنترنت
+  package_info_plus: ^8.0.0 # لمعرفة رقم نسخة التطبيق الحالية
+  http: ^1.2.0  
+
+
+dev_dependencies:
+  flutter_launcher_icons: ^0.13.1
+  flutter_native_splash: ^2.4.0
+
+
+flutter_native_splash:
+  color: "#FFFFFF" # لون خلفية الشاشة
+  image: "assets/logo.png" # اللوجو الخاص بك
+  android_12:
+    image: "assets/logo.png"
+
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter_icons:
+  android: true
+  ios: false
+  image_path: "assets/images/icon.png"
+
+flutter: # تأكدي أن كلمة assets تابعة لـ flutter (بمسافتين بادئة)
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/data/
+    - assets/data/weekly_plans/
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  web: true # هذا سيقوم بتحديث مجلد web تلقائياً
+  image_path: "assets/images/icon.png"
+  adaptive_icon_background: "#ffffff"
+  adaptive_icon_foreground: "assets/images/icon.png"

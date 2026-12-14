@@ -1,0 +1,1063 @@
+{
+  "id": "plan_10_months",
+  "weekly_plan_id": "plan_10_months_v1",
+  "title_ar": "جدول الشهر العاشر",
+  "title_en": "10th Month Plan",
+  "age_group": "10_months",
+  "description_ar": "نكهات جديدة + أكل أصابع",
+  "description_en": "New Flavors + Finger Foods",
+  "shopping_list_generation": {
+    "ingredients_ar": [
+      "شوفان",
+      "عدس",
+      "بيض",
+      "زبادي",
+      "دجاج",
+      "سمك",
+      "لحم",
+      "كوسا",
+      "بامية",
+      "ملوخية",
+      "توست"
+    ],
+    "ingredients_en": [
+      "Oats",
+      "Lentils",
+      "Eggs",
+      "Yogurt",
+      "Chicken",
+      "Fish",
+      "Meat",
+      "Zucchini",
+      "Okra",
+      "Molokhia",
+      "Toast"
+    ]
+  },
+  "days": [
+    {
+      "day_number": 1,
+      "day_name_ar": "اليوم 1",
+      "day_name_en": "Day 1",
+      "meals": [
+        {
+          "time_slot": "breakfast",
+          "type": "solid",
+          "recipe_id": 83,
+          "recipe_name_ar": "3 ملاعق شوفان + تفاح مبشور",
+          "recipe_name_en": "3 tbsp Oats + Apple",
+          "portion_ar": "3 ملاعق",
+          "portion_en": "3 tbsp"
+        },
+        {
+          "time_slot": "lunch",
+          "type": "solid",
+          "recipe_id": 40,
+          "recipe_name_ar": "وافل الكوسا + شرائح فراولة",
+          "recipe_name_en": "Zucchini Waffles & strawberry",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        },
+        {
+          "time_slot": "dinner",
+          "type": "solid",
+          "recipe_id": 276,
+          "recipe_name_ar": "بيضة مسلوقة كاملة  مع اصابع البطاطا + زيت زيتون",
+          "recipe_name_en": "1/2 Boiled Egg with Olive Oil + Baked Sweet Potato Sticks"
+         
+        }
+      ]
+    },
+    {
+      "day_number": 2,
+      "day_name_ar": "اليوم 2",
+      "day_name_en": "Day 2",
+      "meals": [
+        {
+          "time_slot": "breakfast",
+          "type": "solid",
+          "recipe_id": 1002,
+          "recipe_name_ar": "نصف شريحة توست + زبدة فول سوداني (رقيقة) + شرائح تفاح مسلوقة",
+          "recipe_name_en": "3 tbsp Semolina + Dates + Pear"
+          
+        },
+        {
+          "time_slot": "lunch",
+          "type": "solid",
+          "recipe_id": 1001,
+          "recipe_name_ar": "شوربة عدس كثيفة القوام (4 ملاعق) مع توست طري",
+          "recipe_name_en": "Meat, Zucchini & Oats"
+          
+        },
+        {
+          "time_slot": "dinner",
+          "type": "solid",
+          "recipe_id": 1001,
+          "recipe_name_ar": "شوربة عدس كثيفة القوام (4 ملاعق) مع توست طري",
+          "recipe_name_en": "Sweet Potato Pancake + Yogurt"
+          
+        }
+      ]
+    },
+    {
+      "day_number": 3,
+      "day_name_ar": "اليوم 3",
+      "day_name_en": "Day 3",
+      "meals": [
+        {
+          "time_slot": "breakfast",
+          "type": "solid",
+          "recipe_id": 1002,
+          "recipe_name_ar": "عصيدة سميد + تمر + كمثرى",
+          "recipe_name_en": "3 tbsp Boiled Wheat + Carrots",
+          "portion_ar": "3 ملاعق",
+          "portion_en": "3 tbsp"
+        },
+        {
+          "time_slot": "lunch",
+          "type": "solid",
+          "recipe_id": 278,
+          "recipe_name_ar": "لحم وكوسا وشوفان",
+          "recipe_name_en": "Stuffed Zucchini (Rice, Minced Meat & Dill)",
+          "portion_ar": "2 حبة",
+          "portion_en": "2 pcs"
+        },
+        {
+          "time_slot": "dinner",
+          "type": "solid",
+          "recipe_id": 32,
+          "recipe_name_ar": "أومليت (بيض مخفوق) بقطعة جبن صغيرة + ربع توست",
+          "recipe_name_en": "Omelet with Cheese Piece + 1/4 Toast"
+        }
+      ]
+    },
+    {
+      "day_number": 4,
+      "day_name_ar": "اليوم 4",
+      "day_name_en": "Day 4",
+      "meals": [
+        {
+          "time_slot": "breakfast",
+          "type": "solid",
+          "recipe_id": 44,
+          "recipe_name_ar": "بان كيك الموز + قطع فراولة",
+          "recipe_name_en": "Soft Cucumber Sticks + Mashed Hummus (Peeled)"
+       
+        },
+        {
+          "time_slot": "lunch",
+          "type": "solid",
+          "recipe_id": 1003,
+          "recipe_name_ar": "محشي كوسا (أرز وخضار ولحم مفروم)",
+          "recipe_name_en": "Banana Cake + Strawberry Pieces"
+        },
+        {
+          "time_slot": "dinner",
+          "type": "solid",
+          "recipe_id": 123,
+          "recipe_name_ar": "مهروس الحمص (2 ملعقة) مع أصابع خيار طرية (بدون قشر)",
+          "recipe_name_en": "Full Fat Yogurt + Healthy Fats (Ground Nuts)",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        }
+      ]
+    },
+    {
+      "day_number": 5,
+      "day_name_ar": "اليوم 5",
+      "day_name_en": "Day 5",
+      "meals": [
+        {
+          "time_slot": "breakfast",
+          "type": "solid",
+          "recipe_id": 2004,
+          "recipe_name_ar": "3 ملاعق قمح مسلوق (بليلة) + موز",
+          "recipe_name_en": "Apple Oat Muffin"
+        },
+        {
+          "time_slot": "lunch",
+          "type": "solid",
+          "recipe_id": 1003,
+          "recipe_name_ar": "محشي كوسا + أصابع جزر مطهية بالبخار",
+          "recipe_name_en": "Vermicelli Soup",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        },
+        {
+          "time_slot": "dinner",
+          "type": "solid",
+          "recipe_id": 0,
+          "recipe_name_ar": "زبادي كامل الدسم + ملعقة زبدة لوز/فول سوداني (دهون مشبعة)",
+          "recipe_name_en": "Rice Mix (Carrots & Peas)",
+          "portion_ar": "3 ملاعق",
+          "portion_en": "3 tbsp"
+        }
+      ]
+    },
+    {
+      "day_number": 6,
+      "day_name_ar": "اليوم 6",
+      "day_name_en": "Day 6",
+      "meals": [
+        {
+          "time_slot": "breakfast",
+          "type": "solid",
+          "recipe_id": 164,
+          "recipe_name_ar": "توست طري + جبن قريش مع فواكة",
+          "recipe_name_en": "Veggies + Soft Toast + Cottage Cheese with Fruit"
+        },
+        {
+          "time_slot": "lunch",
+          "type": "solid",
+          "recipe_id": 2001,
+          "recipe_name_ar": "شوربة خضار + أرز",
+          "recipe_name_en": "Vegetable soup + rice"
+        },
+        {
+          "time_slot": "dinner",
+          "type": "solid",
+          "recipe_id": 32,
+          "recipe_name_ar": "بيضة مقلية (قرص) مقطعة شرائح طولية يمسكها بيده",
+          "recipe_name_en": "Rice Mix (Carrots & Peas)",
+          "portion_ar": "3 ملاعق",
+          "portion_en": "3 tbsp"
+        }
+      ]
+    },
+    {
+      "day_number": 7,
+      "day_name_ar": "اليوم 7",
+      "day_name_en": "Day 7",
+      "meals": [
+        {
+          "time_slot": "breakfast",
+          "type": "solid",
+          "recipe_id":252,
+          "recipe_name_ar": "مافن الشوفان بالتفاح",
+          "recipe_name_en": "Mashed Fava Beans (Peeled) + Olive Oil",
+          "portion_ar": "3 ملاعق",
+          "portion_en": "3 tbsp"
+        },
+        {
+          "time_slot": "lunch",
+          "type": "solid",
+          "recipe_id": 263,
+          "recipe_name_ar": "أرز بالخلطة (جزر وبسلة)",
+          "recipe_name_en": "Cooked Red Pepper Strips",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        },
+        {
+          "time_slot": "dinner",
+          "type": "solid",
+          "recipe_id": 1005,
+          "recipe_name_ar": "فول بدون قشر ومهروس جيدا بزيت الزيتون والليمون + قطع توست من القمح الكامل + شرائح فلفل أحمر مطهي بدون قشر",
+          "recipe_name_en": "Spinach Eggs",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        }
+      ]
+    },
+    {
+      "day_number": 8,
+      "day_name_ar": "اليوم 8",
+      "day_name_en": "Day 8",
+      "meals": [
+        {
+          "time_slot": "breakfast",
+          "type": "solid",
+          "recipe_id": 1002,
+          "recipe_name_ar": "3 ملاعق سميد قمح + خوخ",
+          "recipe_name_en": "3 tbsp Wheat Semolina + Peach",
+          "portion_ar": "3 ملاعق",
+          "portion_en": "3 tbsp"
+        },
+        {
+          "time_slot": "lunch",
+          "type": "solid",
+          "recipe_id": 1010,
+          "recipe_name_ar": "صينية قرنبيط (زهرة) وبطاطس بالفرن",
+          "recipe_name_en": "Cauliflower & Potato Tray in Oven",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        },
+        {
+          "time_slot": "dinner",
+          "type": "solid",
+          "recipe_id": 1009,
+          "recipe_name_ar": "كفتة دجاج منزلية (طرية ومسلوقة) + قطع بطاطا حلوة + أرز",
+          "recipe_name_en": "Homemade Chicken Kofta (Soft) + Sweet Potato Finger + Rice",
+          "portion_ar": "إصبع",
+          "portion_en": "1 finger"
+        }
+      ]
+    },
+    {
+      "day_number": 9,
+      "day_name_ar": "اليوم 9",
+      "day_name_en": "Day 9",
+      "meals": [
+        {
+          "time_slot": "breakfast",
+          "type": "solid",
+          "recipe_id": 2003,
+          "recipe_name_ar": "بسكويت أطفال منزلي + زبادي مع مانجو",
+          "recipe_name_en": "Homemade Baby Biscuit + Yogurt with Mango",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        },
+        {
+          "time_slot": "lunch",
+          "type": "solid",
+          "recipe_id": 1006,
+          "recipe_name_ar": "ملوخية (كمية قليلة) + أرز مصري",
+          "recipe_name_en": "Molokhia (Small Amount) + Egyptian Rice",
+          "portion_ar": "5 ملاعق",
+          "portion_en": "5 tbsp"
+        },
+        {
+          "time_slot": "dinner",
+          "type": "solid",
+          "recipe_id": 3037,
+          "recipe_name_ar": "قطعة سمك فيليه صغيرة مشوية (أوميغا 3 للنوم والمخ) + أرز + شرائح الجزر مطهية",
+          "recipe_name_en": "Small Grilled Fish Fillet + Rice + carrort Slices",
+          "portion_ar": "قطعة صغيرة",
+          "portion_en": "Small piece"
+        }
+      ]
+    },
+    {
+      "day_number": 10,
+      "day_name_ar": "اليوم 10",
+      "day_name_en": "Day 10",
+      "meals": [
+        {
+          "time_slot": "breakfast",
+          "type": "solid",
+          "recipe_id": 57,
+          "recipe_name_ar": "عصيدة التفاح والشمندر",
+          "recipe_name_en": "Apple & Beetroot Porridge",
+          "portion_ar": "4 ملاعق",
+          "portion_en": "4 tbsp"
+        },
+        {
+          "time_slot": "lunch",
+          "type": "solid",
+          "recipe_id": 1007,
+          "recipe_name_ar": "شوربة لسان عصفور بالخضار والدجاج",
+          "recipe_name_en": "Orzo Soup with Veggies & Chicken",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        },
+        {
+          "time_slot": "dinner",
+          "type": "solid",
+          "recipe_id": 0,
+          "recipe_name_ar": "جبن قريش (بدون ملح) مع طماطم مقشرة وزيت زيتون وتوست طري",
+          "recipe_name_en": "Cottage Cheese (Unsalted) w/ Peeled Tomato, Olive Oil & Toast",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        }
+      ]
+    },
+    {
+      "day_number": 11,
+      "day_name_ar": "اليوم 11",
+      "day_name_en": "Day 11",
+      "meals": [
+        {
+          "time_slot": "breakfast",
+          "type": "solid",
+          "recipe_id": 95,
+          "recipe_name_ar": "زبادي بالتوت (أو فراولة)",
+          "recipe_name_en": "yogurt with Berries (or Strawberry)",
+          "portion_ar": "4 ملاعق",
+          "portion_en": "4 tbsp"
+        },
+        {
+          "time_slot": "lunch",
+          "type": "solid",
+          "recipe_id": 1007,
+          "recipe_name_ar": "شوربة لسان عصفور بالخضار والدجاج",
+          "recipe_name_en": "Orzo Soup with Veggies & Chicken",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        },
+        {
+          "time_slot": "dinner",
+          "type": "solid",
+          "recipe_id": 960,
+          "recipe_name_ar": "كبدة دجاج (مطهية جيداً ومهروسة) - غنية جداً بالحديد مع البطاطس المهروسة ورشة كمون",
+          "recipe_name_en": "Chicken Liver (Well Cooked & Mashed) with Mashed Potato",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        }
+      ]
+    },
+    {
+      "day_number": 12,
+      "day_name_ar": "اليوم 12",
+      "day_name_en": "Day 12",
+      "meals": [
+        {
+          "time_slot": "breakfast",
+          "type": "solid",
+          "recipe_id": 142,
+          "recipe_name_ar": "زبادي بالتين والسمسم",
+          "recipe_name_en": "Yogurt & Fig"
+     
+        },
+        {
+          "time_slot": "lunch",
+          "type": "solid",
+          "recipe_id": 151,
+          "recipe_name_ar": "معكرونة بالخضروات",
+          "recipe_name_en": "Pasta with Veggies"
+      
+        },
+        {
+          "time_slot": "dinner",
+          "type": "solid",
+          "recipe_id": 46,
+          "recipe_name_ar": "فطائر البيض المحشوة + شرائح الخيار",
+          "recipe_name_en": "Stuffed Egg Pancakes + cucumber",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        }
+      ]
+    },
+    {
+      "day_number": 13,
+      "day_name_ar": "اليوم 13",
+      "day_name_en": "Day 13",
+      "meals": [
+        {
+          "time_slot": "breakfast",
+          "type": "solid",
+          "recipe_id": 46,
+          "recipe_name_ar": "فطائر البيض المحشوة + زبادي",
+          "recipe_name_en": "Stuffed Egg Pancakes + Yogurt",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        },
+        {
+          "time_slot": "lunch",
+          "type": "solid",
+          "recipe_id": 0,
+          "recipe_name_ar": "خضار سوتيه (بروكلي وكوسة) + مكرونة",
+          "recipe_name_en": "Sautéed Veggies (Broccoli & Zucchini) + Pasta",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        },
+        {
+          "time_slot": "dinner",
+          "type": "solid",
+          "recipe_id": 141,
+          "recipe_name_ar": "زبادي بالكمثرى وعين الجمل",
+          "recipe_name_en": "Yogurt with Pear & Walnut",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        }
+      ]
+    },
+    {
+      "day_number": 14,
+      "day_name_ar": "اليوم 14",
+      "day_name_en": "Day 14",
+      "meals": [
+        {
+          "time_slot": "breakfast",
+          "type": "solid",
+          "recipe_id": 83,
+          "recipe_name_ar": "شوفان مع تفاح وكمثرى",
+          "recipe_name_en": "Oats with Apple & Pear",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        },
+        {
+          "time_slot": "lunch",
+          "type": "solid",
+          "recipe_id": 126,
+          "recipe_name_ar": "عدس بجبة (عدس بني) مهروس مع أرز (كشري للأطفال) + قطع برتقال",
+          "recipe_name_en": "Mashed Brown Lentils w/ Rice (Baby Koshary) + Orange Pieces",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        },
+        {
+          "time_slot": "dinner",
+          "type": "solid",
+          "recipe_id": 145,
+          "recipe_name_ar": "4 ملاعق زبادي بالتوت وعين الجمل",
+          "recipe_name_en": "4 tbsp Yogurt with Berries & Walnut",
+          "portion_ar": "4 ملاعق",
+          "portion_en": "4 tbsp"
+        }
+      ]
+    },
+    {
+      "day_number": 15,
+      "day_name_ar": "اليوم 15",
+      "day_name_en": "Day 15",
+      "meals": [
+        {
+          "time_slot": "breakfast",
+          "type": "solid",
+          "recipe_id": 0,
+          "recipe_name_ar": "أصابع توست + زبدة فستق/لوز + شرائح موز",
+          "recipe_name_en": "Toast Fingers + Pistachio/Almond Butter + Banana Slices",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        },
+        {
+          "time_slot": "lunch",
+          "type": "solid",
+          "recipe_id": 55,
+          "recipe_name_ar": "كينوا وبطاطا حلوة",
+          "recipe_name_en": "Quinoa & Sweet Potato",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        },
+        {
+          "time_slot": "dinner",
+          "type": "solid",
+          "recipe_id": 106,
+          "recipe_name_ar": "كرات اللحم + معكرونة + قطع الخضار المطهي",
+          "recipe_name_en": "Meatballs + Pasta + Cooked Veggie Pieces",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        }
+      ]
+    },
+    {
+      "day_number": 16,
+      "day_name_ar": "اليوم 16",
+      "day_name_en": "Day 16",
+      "meals": [
+        {
+          "time_slot": "breakfast",
+          "type": "solid",
+          "recipe_id": 39,
+          "recipe_name_ar": "وافل سبانخ والموز + زبادي",
+          "recipe_name_en": " Banana Waffle + Yogurt",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        },
+        {
+          "time_slot": "lunch",
+          "type": "solid",
+          "recipe_id": 0,
+          "recipe_name_ar": "أرز أصفر (بالكركم) + بازلاء",
+          "recipe_name_en": "Yellow Rice (Turmeric) + Peas"
+         
+        },
+        {
+          "time_slot": "dinner",
+          "type": "solid",
+          "recipe_id": 0,
+          "recipe_name_ar": "بيضة مسلوقة مقطعة أرباع (يمسكها ويأكلها) + قطعة من الوافل",
+          "recipe_name_en": "Boiled Egg Quarters (Finger Food) + Waffle Piece",
+          "portion_ar": "بيضة",
+          "portion_en": "1 egg"
+        }
+      ]
+    },
+    {
+      "day_number": 17,
+      "day_name_ar": "اليوم 17",
+      "day_name_en": "Day 17",
+      "meals": [
+        {
+          "time_slot": "breakfast",
+          "type": "solid",
+          "recipe_id": 66,
+          "recipe_name_ar": "3 ملاعق جزر وذرة مهروسة",
+          "recipe_name_en": "3 tbsp Mashed Carrots & Corn"
+         
+        },
+        {
+          "time_slot": "lunch",
+          "type": "solid",
+          "recipe_id": 286,
+          "recipe_name_ar": "أرز + سمك البلطي وقرع العسل 5 ملاعق كبيرة",
+          "recipe_name_en": "Rice + Tilapia & Pumpkin (5 tbsp)",
+          "portion_ar": "5 ملاعق",
+          "portion_en": "5 tbsp"
+        },
+        {
+          "time_slot": "dinner",
+          "type": "solid",
+          "recipe_id": 0,
+          "recipe_name_ar": "ساندوتش جبن شيدر (مبشور ومذاب) في توست أسمر + قطع فواكه",
+          "recipe_name_en": "Melted Cheddar Cheese Sandwich on Brown Toast & fruit slices",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        }
+      ]
+    },
+    {
+      "day_number": 18,
+      "day_name_ar": "اليوم 18",
+      "day_name_en": "Day 18",
+      "meals": [
+        {
+          "time_slot": "breakfast",
+          "type": "solid",
+          "recipe_id": 0,
+          "recipe_name_ar": "سلطة فواكه (مكعبات صغيرة)",
+          "recipe_name_en": "Fruit Salad (Small Cubes)"
+        },
+        {
+          "time_slot": "lunch",
+          "type": "solid",
+          "recipe_id": 3037,
+          "recipe_name_ar": "بطاطس ويدجز (مخبوزة) + جزر مطهية بالبخار + أرز",
+          "recipe_name_en": "Baked Potato Wedges + Steamed carrot + Rice"
+
+        },
+        {
+          "time_slot": "dinner",
+          "type": "solid",
+          "recipe_id": 105,
+          "recipe_name_ar": "شوربة دجاج بالشوفان",
+          "recipe_name_en": "Chicken Soup with oats",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        }
+      ]
+    },
+    {
+      "day_number": 19,
+      "day_name_ar": "اليوم 19",
+      "day_name_en": "Day 19",
+      "meals": [
+        {
+          "time_slot": "breakfast",
+          "type": "solid",
+          "recipe_id": 83,
+          "recipe_name_ar": "3 ملاعق شوفان + تفاح مبشور",
+          "recipe_name_en": "3 tbsp Oats + Apple",
+          "portion_ar": "3 ملاعق",
+          "portion_en": "3 tbsp"
+        },
+        {
+          "time_slot": "lunch",
+          "type": "solid",
+          "recipe_id": 909,
+          "recipe_name_ar": "دجاج وجزر وبروكلي + أرز",
+          "recipe_name_en": "Chicken, Carrots, Broccoli + Rice",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        },
+        {
+          "time_slot": "dinner",
+          "type": "solid",
+          "recipe_id": 0,
+          "recipe_name_ar": "زبادي يوناني  + رشة سمسم مطحونة + تين",
+          "recipe_name_en": "Greek Yogurt + Ground Sesame Sprinkle + Fig",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        }
+      ]
+    },
+    {
+      "day_number": 20,
+      "day_name_ar": "اليوم 20",
+      "day_name_en": "Day 20",
+      "meals": [
+        {
+          "time_slot": "breakfast",
+          "type": "solid",
+          "recipe_id": 155,
+          "recipe_name_ar": "مهروس الجوافة المشكل",
+          "recipe_name_en": "Mixed Guava Mash",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        },
+        {
+          "time_slot": "lunch",
+          "type": "solid",
+          "recipe_id": 185,
+          "recipe_name_ar": "بيض مخفوق مع الخضروات + توست طري",
+          "recipe_name_en": "Scrambled Eggs with Veggies + Soft Toast",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        },
+        {
+          "time_slot": "dinner",
+          "type": "solid",
+          "recipe_id": 1012,
+          "recipe_name_ar": "برجر خضروات  مشوي + قطع طماطم بدون قشر + توست طري",
+          "recipe_name_en": "Grilled Veggie Burger ",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        }
+      ]
+    },
+    {
+      "day_number": 21,
+      "day_name_ar": "اليوم 21",
+      "day_name_en": "Day 21",
+      "meals": [
+        {
+          "time_slot": "breakfast",
+          "type": "solid",
+          "recipe_id": 154,
+          "recipe_name_ar": "عصيدة الجوافة والشوفان",
+          "recipe_name_en": "Guava & Oat Porridge",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        },
+        {
+          "time_slot": "lunch",
+          "type": "solid",
+          "recipe_id": 0,
+          "recipe_name_ar": "خضار مشكل مطهو على البخار + أرز",
+          "recipe_name_en": "Steamed Mixed Veggies &RICE",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        },
+        {
+          "time_slot": "dinner",
+          "type": "solid",
+          "recipe_id": 174,
+          "recipe_name_ar": "سمك سالمون مهروس مع بطاطس ",
+          "recipe_name_en": "Mashed Salmon w/ Potato + Peeled Tomato Pieces + Toast",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        }
+      ]
+    },
+    {
+      "day_number": 22,
+      "day_name_ar": "اليوم 22",
+      "day_name_en": "Day 22",
+      "meals": [
+           {
+          "time_slot": "breakfast",
+          "type": "solid",
+          "recipe_id": 2004,
+          "recipe_name_ar": "3 ملاعق قمح مسلوق (بليلة) + موز",
+          "recipe_name_en": "Apple Oat Muffin"
+        },
+        {
+          "time_slot": "lunch",
+          "type": "solid",
+          "recipe_id": 1013,
+          "recipe_name_ar": "أرز بالشعيرية + بامية مهروسة",
+          "recipe_name_en": "Rice w/ Vermicelli + Mashed Okra"
+        },
+        {
+          "time_slot": "dinner",
+          "type": "solid",
+          "recipe_id": 32,
+          "recipe_name_ar": "بيضة أومليت مقطع صغير + قطعه  خبز وقطعه فواكه",
+          "recipe_name_en": "Omelet (Small Pieces) + fruit slieces and bread"
+        }
+      ]
+    },
+    {
+      "day_number": 23,
+      "day_name_ar": "اليوم 23",
+      "day_name_en": "Day 23",
+      "meals": [
+        {
+          "time_slot": "breakfast",
+          "type": "solid",
+          "recipe_id": 0,
+          "recipe_name_ar": "توست + زبدة فول سوداني وموز",
+          "recipe_name_en": "Toast + Peanut Butter + Banana",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        },
+        {
+          "time_slot": "lunch",
+          "type": "solid",
+          "recipe_id": 2001,
+          "recipe_name_ar": "شوربة خضار حمراء (طماطم)",
+          "recipe_name_en": "Red Veggie Soup (Tomato)",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        },
+        {
+          "time_slot": "dinner",
+          "type": "solid",
+          "recipe_id": 126,
+          "recipe_name_ar": "أرز بالعدس الأصفر  +  شرائح فاكهة",
+          "recipe_name_en": "Yellow Lentils & Rice (Yellow Koshary) + ORANGE SLICES",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        }
+      ]
+    },
+    
+  {
+    "id": 2002,
+    "title": "معكرونة بصوص البيستو المنزلي",
+    "age": "10 أشهر",
+    "image": "assets/images/baby_pesto_pasta.webp",
+    "tags": [
+      "9-12 شهر",
+      "غني بالدهون الصحية",
+      "نكهات طبيعية",
+      "وجبة غداء",
+      "تطوير المهارات الحركية",
+      "خالي من الملح"
+    ],
+    "ingredients": [
+      "نصف كوب معكرونة (أشكال صغيرة أو مقطعة)",
+      "نصف كوب أوراق ريحان طازجة",
+      "1 ملعقة كبيرة زيت زيتون بكر",
+      "1 ملعقة صغيرة صنوبر أو جوز مطحون (اختياري)",
+      "نصف فص ثوم صغير (اختياري للنكهة)",
+      "1 ملعقة كبيرة جبن بارميزان مبشور (قليل الملح)"
+    ],
+    "steps": [
+      "اسلقي المعكرونة في ماء مغلي (بدون ملح) حتى تصبح طرية جداً وسهلة المضغ.",
+      "لتحضير البيستو: اخلطي الريحان، زيت الزيتون، الثوم، والمكسرات المطحونة في محضرة الطعام حتى يصبح المزيج ناعماً.",
+      "صفي المعكرونة واحتفظي بملعقة كبيرة من ماء السلق.",
+      "اخلطي المعكرونة مع صصوص البيستو وماء السلق والجبن المبشور.",
+      "قدميها دافئة، ويمكنك هرس المعكرونة قليلاً إذا لزم الأمر."
+    ],
+    "notes": "الريحان غني بمضادات الأكسدة ويضيف نكهة مميزة بدون ملح",
+    "storage": "يفضل تقديمها طازجة، ويمكن حفظ الصوص منفصلاً لمدة يومين"
+  },
+    {
+      "day_number": 24,
+      "day_name_ar": "اليوم 24",
+      "day_name_en": "Day 24",
+      "meals": [
+        {
+          "time_slot": "breakfast",
+          "type": "solid",
+          "recipe_id": 1019,
+          "recipe_name_ar": "كيكة المج  في الميكرويف",
+          "recipe_name_en": "Mug Cake in Microwave",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        },
+        {
+          "time_slot": "lunch",
+          "type": "solid",
+          "recipe_id": 2002,
+          "recipe_name_ar": "مكرونة بصوص البيستو (ريحان) منزلي",
+          "recipe_name_en": "Pasta with Homemade Pesto (Basil) Sauce",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        },
+        {
+          "time_slot": "dinner",
+          "type": "solid",
+          "recipe_id": 1018,
+          "recipe_name_ar": "قطع دجاج بانيه (مشوية وليست مقلية) طرية + شرائح شمام + أرز",
+          "recipe_name_en": "Grilled Chicken Panne (Soft) + Melon Slices + Rice",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        }
+      ]
+    },
+    {
+      "day_number": 25,
+      "day_name_ar": "اليوم 25",
+      "day_name_en": "Day 25",
+      "meals": [
+        {
+          "time_slot": "breakfast",
+          "type": "solid",
+          "recipe_id": 1002,
+          "recipe_name_ar": "سميد بالتمر",
+          "recipe_name_en": "Wheat Semolina + Fig",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        },
+        {
+          "time_slot": "lunch",
+          "type": "solid",
+          "recipe_id": 1015,
+          "recipe_name_ar": "كوسة بالبشاميل (خفيف)",
+          "recipe_name_en": "Zucchini Béchamel (Light)",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        },
+        {
+          "time_slot": "dinner",
+          "type": "solid",
+          "recipe_id": 2000,
+          "recipe_name_ar": "حمص بالطحينة يغمس فيها بخبز طري",
+          "recipe_name_en": "Hummus w/ Tahini + Soft Bread + Strawberry Pieces",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        }
+      ]
+    },
+    {
+      "day_number": 26,
+      "day_name_ar": "اليوم 26",
+      "day_name_en": "Day 26",
+      "meals": [
+        {
+          "time_slot": "breakfast",
+          "type": "solid",
+          "recipe_id": 0,
+          "recipe_name_ar": "3 ملاعق برغل مفلفل + تفاح",
+          "recipe_name_en": "3 tbsp Bulgur + Apple",
+          "portion_ar": "3 ملاعق",
+          "portion_en": "3 tbsp"
+        },
+        {
+          "time_slot": "lunch",
+          "type": "solid",
+          "recipe_id": 0,
+          "recipe_name_ar": "يخنة بطاطس وجزر",
+          "recipe_name_en": "Potato & Carrot Stew",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        },
+        {
+          "time_slot": "dinner",
+          "type": "solid",
+          "recipe_id": 38,
+          "recipe_name_ar": "فطائر الموز والسبانخ مقطعة شرائح طولية + قطع فراولة",
+          "recipe_name_en": "Banana Spinach Pancakes (Strips)",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        }
+      ]
+    },
+    {
+      "day_number": 27,
+      "day_name_ar": "اليوم 27",
+      "day_name_en": "Day 27",
+      "meals": [
+        {
+          "time_slot": "breakfast",
+          "type": "solid",
+          "recipe_id": 1016,
+          "recipe_name_ar": "مهلبية برتقال ونشا",
+          "recipe_name_en": "Orange & Cornstarch Pudding",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        },
+        {
+          "time_slot": "lunch",
+          "type": "solid",
+          "recipe_id": 956,
+          "recipe_name_ar": "أرز + فاصوليا بيضاء (مطهية جيداً)",
+          "recipe_name_en": "Rice + White Beans (Well Cooked)",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        },
+        {
+          "time_slot": "dinner",
+          "type": "solid",
+          "recipe_id": 111,
+          "recipe_name_ar": "بيص مسلوق مهروس مع أفوكادو (دهون وبروتين) + توست من القمح الكامل",
+          "recipe_name_en": "Boiled Egg + Mashed Avocado + Toast",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        }
+      ]
+    },
+    {
+      "day_number": 28,
+      "day_name_ar": "اليوم 28",
+      "day_name_en": "Day 28",
+      "meals": [
+        {
+          "time_slot": "breakfast",
+          "type": "solid",
+          "recipe_id": 37,
+          "recipe_name_ar": "بان كيك   بالجبن القريش + قطع مانجو",
+          "recipe_name_en": "CHESSE Pancake + MANGO",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        },
+        {
+          "time_slot": "lunch",
+          "type": "solid",
+          "recipe_id": 55,
+          "recipe_name_ar": "خضار + كينوا",
+          "recipe_name_en": "Potato, Sweet Potato & Quinoa Bowl",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        },
+        {
+          "time_slot": "dinner",
+          "type": "solid",
+          "recipe_id": 145,
+          "recipe_name_ar": "زبادي بالفواكه",
+          "recipe_name_en": "Yogurt w/ Fruit + 1 tsp Ground NUTS",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        }
+      ]
+    },
+    {
+      "day_number": 29,
+      "day_name_ar": "اليوم 29",
+      "day_name_en": "Day 29",
+      "meals": [
+        {
+          "time_slot": "breakfast",
+          "type": "solid",
+          "recipe_id": 97,
+          "recipe_name_ar": "4 ملاعق كيوي وتفاح وكوسا",
+          "recipe_name_en": "4 tbsp Kiwi, Apple & Zucchini",
+          "portion_ar": "4 ملاعق",
+          "portion_en": "4 tbsp"
+        },
+        {
+          "time_slot": "lunch",
+          "type": "solid",
+          "recipe_id": 102,
+          "recipe_name_ar": " كبدة دجاج +أرز + قطع برتقال  ",
+          "recipe_name_en": "4 tbsp Chicken Liver Mash + TOAST",
+          "portion_ar": "5 ملاعق",
+          "portion_en": "5 tbsp"
+        },
+        {
+          "time_slot": "dinner",
+          "type": "solid",
+          "recipe_id": 226,
+          "recipe_name_ar": "  تونة بالزبادي",
+          "recipe_name_en": "Tuna Dip",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        }
+      ]
+    },
+    {
+      "day_number": 30,
+      "day_name_ar": "اليوم 30",
+      "day_name_en": "Day 30",
+      "meals": [
+        {
+          "time_slot": "breakfast",
+          "type": "solid",
+          "recipe_id": 61,
+          "recipe_name_ar": "مهروس الباذنجان والبطاطس والتفاح",
+          "recipe_name_en": "Eggplant, Potato & Apple Mash",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        },
+        {
+          "time_slot": "lunch",
+          "type": "solid",
+          "recipe_id": 280,
+          "recipe_name_ar": "لحم وقرع وكسكسي",
+          "recipe_name_en": "Meat, Pumpkin & Couscous",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        },
+        {
+          "time_slot": "dinner",
+          "type": "solid",
+          "recipe_id": 141,
+          "recipe_name_ar": "زبادي بالكمثرى وعين الجمل",
+          "recipe_name_en": "Yogurt with Pear & Walnut",
+          "portion_ar": "وجبة",
+          "portion_en": "1 meal"
+        }
+      ]
+    }
+  ]
+}

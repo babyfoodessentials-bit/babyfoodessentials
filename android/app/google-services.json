@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1088366778766",
+    "project_id": "drrehamapp-a8b37",
+    "storage_bucket": "drrehamapp-a8b37.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1088366778766:android:377b585300402e5d26acdf",
+        "android_client_info": {
+          "package_name": "com.babyfoodessentials.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDWOOXCEZP-iuGZT8EYxVywq89LDqN88xw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1088366778766:android:36edd0fa0bf83e5026acdf",
+        "android_client_info": {
+          "package_name": "com.babyfoodessentials.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDWOOXCEZP-iuGZT8EYxVywq89LDqN88xw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

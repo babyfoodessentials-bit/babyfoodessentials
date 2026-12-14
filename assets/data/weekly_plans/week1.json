@@ -1,0 +1,819 @@
+
+{
+  "weekly_plan_id": "week_1_intro",
+  "title_ar": "الأسبوع الأول: اختبار التحسس",
+  "title_en": "Week 1: Allergy Testing",
+  "age_group": "4-6_months",
+  "shopping_list_generation": {
+    "ingredients_ar": ["كوسة", "جزر", "أرز مطحون", "حليب"],
+    "ingredients_en": ["Zucchini", "Carrots", "Ground Rice", "Milk"]
+  },
+  "days": [
+    {
+      "day_number": 1,
+      "day_name_ar": "السبت",
+      "day_name_en": "Saturday",
+      "focus_tip_ar": "ابدئي بكمية صغيرة جداً. نصف ملعقة تكفي للتجربة.",
+      "focus_tip_en": "Start very small. Half a teaspoon is enough to test.",
+      "meals": [
+        {
+          "time_slot": "morning",
+          "type": "milk",
+          "title_ar": "رضاعة (عند الاستيقاظ)",
+          "title_en": "Milk (Upon waking up)"
+        },
+        {
+          "time_slot": "breakfast",
+          "type": "solid",
+          "recipe_id": 8,
+          "recipe_name_ar": "هريس الكوسة (يوم 1)",
+          "recipe_name_en": "Zucchini Puree (Day 1)",
+          "image": "assets/images/zucchini.webp",
+          "portion_ar": "0.5 - 1 ملعقة صغيرة (بعد الرضاعة بـ 1.5 ساعة)",
+          "portion_en": "0.5 - 1 tsp (1.5 hrs after milk)",
+          "is_new_flavor": true
+        }
+      ]
+    },
+    {
+      "day_number": 2,
+      "day_name_ar": "الأحد",
+      "day_name_en": "Sunday",
+      "focus_tip_ar": "يمكنك زيادة الكمية قليلاً اليوم إذا لم تظهر أعراض.",
+      "focus_tip_en": "You can increase the portion slightly today.",
+      "meals": [
+        {
+          "time_slot": "morning",
+          "type": "milk",
+          "title_ar": "رضاعة (عند الاستيقاظ)",
+          "title_en": "Milk (Upon waking up)"
+        },
+        {
+          "time_slot": "breakfast",
+          "type": "solid",
+          "recipe_id": 8,
+          "recipe_name_ar": "هريس الكوسة (يوم 2)",
+          "recipe_name_en": "Zucchini Puree (Day 2)",
+          "image": "assets/images/zucchini.webp",
+          "portion_ar": "1 - 2 ملعقة صغيرة (بعد الرضاعة بـ 1.5 ساعة)",
+          "portion_en": "1 - 2 tsp (1.5 hrs after milk)",
+          "is_new_flavor": false
+        }
+      ]
+    },
+    {
+      "day_number": 3,
+      "day_name_ar": "الاثنين",
+      "day_name_en": "Monday",
+      "focus_tip_ar": "اليوم الأخير للكوسة. راقبي أي تغيرات متأخرة.",
+      "focus_tip_en": "Last Zucchini day. Watch for late reactions.",
+      "meals": [
+        {
+          "time_slot": "morning",
+          "type": "milk",
+          "title_ar": "رضاعة (عند الاستيقاظ)",
+          "title_en": "Milk (Upon waking up)"
+        },
+        {
+          "time_slot": "breakfast",
+          "type": "solid",
+          "recipe_id": 8,
+          "recipe_name_ar": "هريس الكوسة (يوم 3)",
+          "recipe_name_en": "Zucchini Puree (Day 3)",
+          "image": "assets/images/zucchini.webp",
+          "portion_ar": "1 - 2 ملعقة صغيرة (بعد الرضاعة بـ 1.5 ساعة)",
+          "portion_en": "1 - 2 tsp (1.5 hrs after milk)",
+          "is_new_flavor": false
+        }
+      ]
+    },
+    {
+      "day_number": 4,
+      "day_name_ar": "الثلاثاء",
+      "day_name_en": "Tuesday",
+      "focus_tip_ar": "صنف جديد: الجزر. نبدأ بنصف ملعقة مجدداً.",
+      "focus_tip_en": "New item: Carrots. Start with half tsp again.",
+      "meals": [
+        {
+          "time_slot": "morning",
+          "type": "milk",
+          "title_ar": "رضاعة (عند الاستيقاظ)",
+          "title_en": "Milk (Upon waking up)"
+        },
+        {
+          "time_slot": "breakfast",
+          "type": "solid",
+          "recipe_id": 6,
+          "recipe_name_ar": "هريس الجزر (يوم 1)",
+          "recipe_name_en": "Carrot Puree (Day 1)",
+          "image": "assets/images/carrot.webp",
+          "portion_ar": "0.5 - 1 ملعقة صغيرة (بعد الرضاعة بـ 1.5 ساعة)",
+          "portion_en": "0.5 - 1 tsp (1.5 hrs after milk)",
+          "is_new_flavor": true
+        }
+      ]
+    },
+    {
+      "day_number": 5,
+      "day_name_ar": "الأربعاء",
+      "day_name_en": "Wednesday",
+      "focus_tip_ar": "الجزر مفيد للنظر. زيدي الكمية قليلاً.",
+      "focus_tip_en": "Carrots are good for vision. Increase slightly.",
+      "meals": [
+        {
+          "time_slot": "morning",
+          "type": "milk",
+          "title_ar": "رضاعة (عند الاستيقاظ)",
+          "title_en": "Milk (Upon waking up)"
+        },
+        {
+          "time_slot": "breakfast",
+          "type": "solid",
+          "recipe_id": 6,
+          "recipe_name_ar": "هريس الجزر (يوم 2)",
+          "recipe_name_en": "Carrot Puree (Day 2)",
+          "image": "assets/images/carrot.webp",
+          "portion_ar": "1 - 2 ملعقة صغيرة (بعد الرضاعة بـ 1.5 ساعة)",
+          "portion_en": "1 - 2 tsp (1.5 hrs after milk)",
+          "is_new_flavor": false
+        }
+      ]
+    },
+    {
+      "day_number": 6,
+      "day_name_ar": "الخميس",
+      "day_name_en": "Thursday",
+      "focus_tip_ar": "اليوم الأخير للجزر. هل أحب الطعم؟",
+      "focus_tip_en": "Last Carrot day. Did baby like it?",
+      "meals": [
+        {
+          "time_slot": "morning",
+          "type": "milk",
+          "title_ar": "رضاعة (عند الاستيقاظ)",
+          "title_en": "Milk (Upon waking up)"
+        },
+        {
+          "time_slot": "breakfast",
+          "type": "solid",
+          "recipe_id": 6,
+          "recipe_name_ar": "هريس الجزر (يوم 3)",
+          "recipe_name_en": "Carrot Puree (Day 3)",
+          "image": "assets/images/carrot.webp",
+          "portion_ar": "1 - 2 ملعقة صغيرة (بعد الرضاعة بـ 1.5 ساعة)",
+          "portion_en": "1 - 2 tsp (1.5 hrs after milk)",
+          "is_new_flavor": false
+        }
+      ]
+    },
+    {
+      "day_number": 7,
+      "day_name_ar": "الجمعة",
+      "day_name_en": "Friday",
+      "focus_tip_ar": "حبوب الأرز. خفيفة وسهلة الهضم.",
+      "focus_tip_en": "Rice cereal. Light and easy to digest.",
+      "meals": [
+        {
+          "time_slot": "morning",
+          "type": "milk",
+          "title_ar": "رضاعة (عند الاستيقاظ)",
+          "title_en": "Milk (Upon waking up)"
+        },
+        {
+          "time_slot": "breakfast",
+          "type": "solid",
+          "recipe_id": 2,
+          "recipe_name_ar": "حبوب الأرز (يوم 1)",
+          "recipe_name_en": "Rice Cereal (Day 1)",
+          "image": "assets/images/rice_cereal.webp",
+          "portion_ar": "0.5 - 1 ملعقة + حليب (بعد الرضاعة بـ 1.5 ساعة)",
+          "portion_en": "0.5 - 1 tbsp + milk (1.5 hrs after milk)",
+          "is_new_flavor": true
+        }
+      ]
+    },
+  {
+    "day_number": 8,
+    "day_name_ar": "السبت",
+    "day_name_en": "Saturday",
+    "focus_tip_ar": "نبدأ بخلط صنفين جربناهما سابقاً (الجزر والأرز).",
+    "focus_tip_en": "Start by mixing two familiar ingredients (Carrot & Rice).",
+    "meals": [
+      {
+        "time_slot": "morning",
+        "type": "milk",
+        "title_ar": "رضاعة (صباحاً)",
+        "title_en": "Milk (Morning)"
+      },
+      {
+        "time_slot": "breakfast",
+        "type": "solid",
+        "recipe_id": 301,
+        "recipe_name_ar": "مهروس الأرز والجزر",
+        "recipe_name_en": "Rice & Carrot Mash",
+        "image": "assets/images/rice_carrot.webp",
+        "portion_ar": "2 - 3 ملاعق صغيرة",
+        "portion_en": "2 - 3 tsp",
+        "is_new_flavor": false
+      }
+    ]
+  },
+  {
+    "day_number": 9,
+    "day_name_ar": "الأحد",
+    "day_name_en": "Sunday",
+    "focus_tip_ar": "الأرز يعطي قواماً والكوسة سهلة الهضم.",
+    "focus_tip_en": "Rice adds texture, Zucchini is easy to digest.",
+    "meals": [
+      {
+        "time_slot": "morning",
+        "type": "milk",
+        "title_ar": "رضاعة",
+        "title_en": "Milk"
+      },
+      {
+        "time_slot": "breakfast",
+        "type": "solid",
+        "recipe_id": 300,
+        "recipe_name_ar": "مهروس الأرز والكوسة",
+        "recipe_name_en": "Rice & Zucchini Puree",
+        "image": "assets/images/rice_zucchini.webp",
+        "portion_ar": "3 ملاعق صغيرة",
+        "portion_en": "3 tsp",
+        "is_new_flavor": false
+      }
+    ]
+  },
+  {
+    "day_number": 10,
+    "day_name_ar": "الاثنين",
+    "day_name_en": "Monday",
+    "focus_tip_ar": "صنف جديد! التفاح طعمه حلو وسيحبه الطفل.",
+    "focus_tip_en": "New Flavor! Apple is sweet and babies love it.",
+    "meals": [
+      {
+        "time_slot": "morning",
+        "type": "milk",
+        "title_ar": "رضاعة",
+        "title_en": "Milk"
+      },
+      {
+        "time_slot": "breakfast",
+        "type": "solid",
+        "recipe_id": 10,
+        "recipe_name_ar": "هريس التفاح (بيوريه)",
+        "recipe_name_en": "Apple Puree",
+        "image": "assets/images/apple.webp",
+        "portion_ar": "1 - 2 ملعقة (تجربة)",
+        "portion_en": "1 - 2 tsp (Testing)",
+        "is_new_flavor": true
+      }
+    ]
+  },
+  {
+    "day_number": 11,
+    "day_name_ar": "الثلاثاء",
+    "day_name_en": "Tuesday",
+    "focus_tip_ar": "خلط الفاكهة مع الخضار (تفاح وكوسة) يعادل الطعم.",
+    "focus_tip_en": "Mixing fruit with veggie (Apple & Zucchini) balances taste.",
+    "meals": [
+      {
+        "time_slot": "morning",
+        "type": "milk",
+        "title_ar": "رضاعة",
+        "title_en": "Milk"
+      },
+      {
+        "time_slot": "breakfast",
+        "type": "solid",
+        "recipe_id": 303,
+        "recipe_name_ar": "تفاح وكوسة",
+        "recipe_name_en": "Apple & Zucchini",
+        "image": "assets/images/apple_zucchini.webp",
+        "portion_ar": "3 ملاعق صغيرة",
+        "portion_en": "3 tsp",
+        "is_new_flavor": false
+      }
+    ]
+  },
+  {
+    "day_number": 12,
+    "day_name_ar": "الأربعاء",
+    "day_name_en": "Wednesday",
+    "focus_tip_ar": "الأرز مع التفاح وجبة مشبعة ومريحة للمعدة.",
+    "focus_tip_en": "Rice with Apple is filling and gentle.",
+    "meals": [
+      {
+        "time_slot": "morning",
+        "type": "milk",
+        "title_ar": "رضاعة",
+        "title_en": "Milk"
+      },
+      {
+        "time_slot": "breakfast",
+        "type": "solid",
+        "recipe_id": 302,
+        "recipe_name_ar": "أرز بالتفاح",
+        "recipe_name_en": "Rice & Apple Porridge",
+        "image": "assets/images/rice_apple.webp",
+        "portion_ar": "3 - 4 ملاعق",
+        "portion_en": "3 - 4 tsp",
+        "is_new_flavor": false
+      }
+    ]
+  },
+  {
+    "day_number": 13,
+    "day_name_ar": "الخميس",
+    "day_name_en": "Thursday",
+    "focus_tip_ar": "صنف جديد: الشوفان. راقبي أي علامات تحسس (جلوتين).",
+    "focus_tip_en": "New Item: Oats. Watch for allergy signs (Gluten).",
+    "meals": [
+      {
+        "time_slot": "morning",
+        "type": "milk",
+        "title_ar": "رضاعة",
+        "title_en": "Milk"
+      },
+      {
+        "time_slot": "breakfast",
+        "type": "solid",
+        "recipe_id": 3,
+        "recipe_name_ar": "هريس الشوفان",
+        "recipe_name_en": "Oat Porridge",
+        "image": "assets/images/oats.webp",
+        "portion_ar": "1 - 2 ملعقة (تجربة)",
+        "portion_en": "1 - 2 tsp (Testing)",
+        "is_new_flavor": true
+      }
+    ]
+  },
+  {
+    "day_number": 14,
+    "day_name_ar": "الجمعة",
+    "day_name_en": "Friday",
+    "focus_tip_ar": "الشوفان مع التفاح وجبة غنية بالألياف تمنع الإمساك.",
+    "focus_tip_en": "Oats & Apple is rich in fiber to prevent constipation.",
+    "meals": [
+      {
+        "time_slot": "morning",
+        "type": "milk",
+        "title_ar": "رضاعة",
+        "title_en": "Milk"
+      },
+      {
+        "time_slot": "breakfast",
+        "type": "solid",
+        "recipe_id": 304,
+        "recipe_name_ar": "شوفان وتفاح",
+        "recipe_name_en": "Oats & Apple",
+        "image": "assets/images/oats_apple.webp",
+        "portion_ar": "4 ملاعق صغيرة",
+        "portion_en": "4 tsp",
+        "is_new_flavor": false
+      }
+    ]
+  },
+  {
+    "day_number": 15,
+    "day_name_ar": "السبت",
+    "day_name_en": "Saturday",
+    "focus_tip_ar": "نبدأ بخلط  (شوفان وجزر) .",
+    "focus_tip_en": "Start with  (Oats & Carrot).",
+    "meals": [
+      {
+        "time_slot": "morning",
+        "type": "milk",
+        "title_ar": "رضاعة",
+        "title_en": "Milk"
+      },
+      {
+        "time_slot": "breakfast",
+        "type": "solid",
+        "recipe_id": 305,
+        "recipe_name_ar": "شوفان وجزر",
+        "recipe_name_en": "Oats & Carrot",
+        "image": "assets/images/oats_carrot.webp",
+        "portion_ar": "2 - 3 ملاعق",
+        "portion_en": "2 - 3 tsp",
+        "is_new_flavor": false
+      }
+    ]
+  },
+  {
+    "day_number": 16,
+    "day_name_ar": "الأحد",
+    "day_name_en": "Sunday",
+    "focus_tip_ar": "صنف جديد! الموز (محبوب الأطفال).",
+    "focus_tip_en": "New Item! Banana (Babies' favorite).",
+    "meals": [
+      {
+        "time_slot": "morning",
+        "type": "milk",
+        "title_ar": "رضاعة",
+        "title_en": "Milk"
+      },
+      {
+        "time_slot": "breakfast",
+        "type": "solid",
+        "recipe_id": 7,
+        "recipe_name_ar": "مهروس الموز",
+        "recipe_name_en": "Mashed Banana",
+        "image": "assets/images/banana.webp",
+        "portion_ar": "1 - 2 ملعقة (تجربة)",
+        "portion_en": "1 - 2 tsp (Testing)",
+        "is_new_flavor": true
+      }
+    ]
+  },
+  {
+    "day_number": 17,
+    "day_name_ar": "الاثنين",
+    "day_name_en": "Monday",
+    "focus_tip_ar": "الموز مع الشوفان وجبة مثالية ومشبعة.",
+    "focus_tip_en": "Banana with Oats is a perfect filling meal.",
+    "meals": [
+      {
+        "time_slot": "morning",
+        "type": "milk",
+        "title_ar": "رضاعة",
+        "title_en": "Milk"
+      },
+      {
+        "time_slot": "breakfast",
+        "type": "solid",
+        "recipe_id": 310,
+        "recipe_name_ar": "شوفان بالموز",
+        "recipe_name_en": "Oats & Banana",
+        "image": "assets/images/oats_banana.webp",
+        "portion_ar": "2 ملاعق كبيرة",
+        "portion_en": "2 tbsp",
+        "is_new_flavor": false
+      }
+    ]
+  },
+  {
+    "day_number": 18,
+    "day_name_ar": "الثلاثاء",
+    "day_name_en": "Tuesday",
+    "focus_tip_ar": "خلط الفاكهتين (موز وتفاح) لتعزيز المناعة.",
+    "focus_tip_en": "Mixing fruits (Banana & Apple) boosts immunity.",
+    "meals": [
+      {
+        "time_slot": "morning",
+        "type": "milk",
+        "title_ar": "رضاعة",
+        "title_en": "Milk"
+      },
+      {
+        "time_slot": "breakfast",
+        "type": "solid",
+        "recipe_id": 311,
+        "recipe_name_ar": "موز وتفاح",
+        "recipe_name_en": "Banana & Apple",
+        "image": "assets/images/banana_apple.webp",
+        "portion_ar": "2 - 3 ملاعق",
+        "portion_en": "2 - 3 tsp",
+        "is_new_flavor": false
+      }
+    ]
+  },
+  {
+    "day_number": 19,
+    "day_name_ar": "الأربعاء",
+    "day_name_en": "Wednesday",
+    "focus_tip_ar": "صنف جديد هام جداً: الأفوكادو (لنمو المخ).",
+    "focus_tip_en": "New Superfood: Avocado (For brain growth).",
+    "meals": [
+      {
+        "time_slot": "morning",
+        "type": "milk",
+        "title_ar": "رضاعة",
+        "title_en": "Milk"
+      },
+      {
+        "time_slot": "breakfast",
+        "type": "solid",
+        "recipe_id": 4,
+        "recipe_name_ar": "مهروس الأفوكادو",
+        "recipe_name_en": "Mashed Avocado",
+        "image": "assets/images/avocado.webp",
+        "portion_ar": "1 - 2 ملعقة (تجربة)",
+        "portion_en": "1 - 2 tsp (Testing)",
+        "is_new_flavor": true
+      }
+    ]
+  },
+  {
+    "day_number": 20,
+    "day_name_ar": "الخميس",
+    "day_name_en": "Thursday",
+    "focus_tip_ar": "خلط دهون الأفوكادو مع الجزر يساعد امتصاص الفيتامينات.",
+    "focus_tip_en": "Avocado fats help absorb vitamins from carrots.",
+    "meals": [
+      {
+        "time_slot": "morning",
+        "type": "milk",
+        "title_ar": "رضاعة",
+        "title_en": "Milk"
+      },
+      {
+        "time_slot": "breakfast",
+        "type": "solid",
+        "recipe_id": 189,
+        "recipe_name_ar": "أفوكادو وجزر",
+        "recipe_name_en": "Avocado & Carrot",
+        "image": "assets/images/avocado_carrot.webp",
+        "portion_ar": "2 -3ملاعق صغيرة",
+        "portion_en": "2 -3 tsp",
+        "is_new_flavor": false
+      }
+    ]
+  },
+  {
+    "day_number": 21,
+    "day_name_ar": "الجمعة",
+    "day_name_en": "Friday",
+    "focus_tip_ar": "وجبة السوبر: أفوكادو وموز (لزيادة الوزن).",
+    "focus_tip_en": "Super Meal: Avocado & Banana (For weight gain).",
+    "meals": [
+      {
+        "time_slot": "morning",
+        "type": "milk",
+        "title_ar": "رضاعة",
+        "title_en": "Milk"
+      },
+      {
+        "time_slot": "breakfast",
+        "type": "solid",
+        "recipe_id": 73,
+        "recipe_name_ar": "أفوكادو وموز",
+        "recipe_name_en": "Avocado & Banana",
+        "image": "assets/images/avocado_banana.webp",
+        "portion_ar": "4 ملاعق صغيرة",
+        "portion_en": "4 tsp",
+        "is_new_flavor": false
+      }
+    ]
+  },
+  {
+    "day_number": 22,
+    "day_name_ar": "السبت",
+    "day_name_en": "Saturday",
+    "focus_tip_ar": "نبدأ بإدخال البطاطا الحلوة ووجبتين يومياً.",
+    "focus_tip_en": "Starting Sweet Potato and two meals a day.",
+    "meals": [
+      {
+        "time_slot": "morning",
+        "type": "milk",
+        "title_ar": "رضاعة",
+        "title_en": "Milk"
+      },
+      {
+        "time_slot": "breakfast",
+        "type": "solid",
+        "recipe_id": 5,
+        "recipe_name_ar": "بطاطا حلوة",
+        "recipe_name_en": "Sweet Potato",
+        "image": "assets/images/sweet_potato.webp",
+        "portion_ar": "3 ملاعق صغيرة",
+        "portion_en": "3 tsp",
+        "is_new_flavor": true
+      },
+      {
+        "time_slot": "lunch",
+        "type": "solid",
+        "recipe_id": 302,
+        "recipe_name_ar": "أرز وتفاح",
+        "recipe_name_en": "Rice & Apple",
+        "image": "assets/images/rice_apple.webp",
+        "portion_ar": "3 ملاعق صغيرة",
+        "portion_en": "3 tsp",
+        "is_new_flavor": false
+      }
+    ]
+  },
+  {
+    "day_number": 23,
+    "day_name_ar": "الأحد",
+    "day_name_en": "Sunday",
+    "focus_tip_ar": "خلط البطاطا مع الجزر لتعزيز فيتامين أ.",
+    "focus_tip_en": "Mixing Sweet Potato with Carrot boosts Vitamin A.",
+    "meals": [
+      {
+        "time_slot": "morning",
+        "type": "milk",
+        "title_ar": "رضاعة",
+        "title_en": "Milk"
+      },
+      {
+        "time_slot": "breakfast",
+        "type": "solid",
+        "recipe_id": 320,
+        "recipe_name_ar": "بطاطا حلوة وجزر",
+        "recipe_name_en": "Sweet Potato & Carrot",
+        "image": "assets/images/sweet_potato_carrot.webp",
+        "portion_ar": "4 ملاعق صغيرة",
+        "portion_en": "4 tsp",
+        "is_new_flavor": false
+      },
+      {
+        "time_slot": "lunch",
+        "type": "solid",
+        "recipe_id": 73,
+        "recipe_name_ar": "موز وأفوكادو",
+        "recipe_name_en": "Banana & Avocado",
+        "image": "assets/images/avocado_banana.webp",
+        "portion_ar": "3 ملاعق",
+        "portion_en": "3 tsp",
+        "is_new_flavor": false
+      }
+    ]
+  },
+  {
+    "day_number": 24,
+    "day_name_ar": "الاثنين",
+    "day_name_en": "Monday",
+    "focus_tip_ar": "وجبات مشبعة وغنية بالألياف.",
+    "focus_tip_en": "Filling meals rich in fiber.",
+    "meals": [
+      {
+        "time_slot": "morning",
+        "type": "milk",
+        "title_ar": "رضاعة",
+        "title_en": "Milk"
+      },
+      {
+        "time_slot": "breakfast",
+        "type": "solid",
+        "recipe_id": 321,
+        "recipe_name_ar": "بطاطا حلوة وشوفان",
+        "recipe_name_en": "Sweet Potato & Oats",
+        "image": "assets/images/sweet_potato_oats.webp",
+        "portion_ar": "4 ملاعق",
+        "portion_en": "4 tsp",
+        "is_new_flavor": false
+      },
+      {
+        "time_slot": "lunch",
+        "type": "solid",
+        "recipe_id": 322,
+        "recipe_name_ar": "كوسة وجزر",
+        "recipe_name_en": "Zucchini & Carrot",
+        "image": "assets/images/zucchini_carrot.webp",
+        "portion_ar": "4 ملاعق",
+        "portion_en": "4 tsp",
+        "is_new_flavor": false
+      }
+    ]
+  },
+  {
+    "day_number": 25,
+    "day_name_ar": "الثلاثاء",
+    "day_name_en": "Tuesday",
+    "focus_tip_ar": "صنف جديد: الكمثرى (ممتازة للهضم).",
+    "focus_tip_en": "New Item: Pear (Great for digestion).",
+    "meals": [
+      {
+        "time_slot": "morning",
+        "type": "milk",
+        "title_ar": "رضاعة",
+        "title_en": "Milk"
+      },
+      {
+        "time_slot": "breakfast",
+        "type": "solid",
+        "recipe_id": 11,
+        "recipe_name_ar": "كمثرى",
+        "recipe_name_en": "Pear",
+        "image": "assets/images/pear.webp",
+        "portion_ar": "2 ملعقة (تجربة)",
+        "portion_en": "2 tsp (Testing)",
+        "is_new_flavor": true
+      },
+      {
+        "time_slot": "lunch",
+        "type": "solid",
+        "recipe_id": 323,
+        "recipe_name_ar": "كوسة وشوفان",
+        "recipe_name_en": "Zucchini & Oats",
+        "image": "assets/images/zucchini_oats.webp",
+        "portion_ar": "4 ملاعق",
+        "portion_en": "4 tsp",
+        "is_new_flavor": false
+      }
+    ]
+  },
+  {
+    "day_number": 26,
+    "day_name_ar": "الأربعاء",
+    "day_name_en": "Wednesday",
+    "focus_tip_ar": "خلط الفواكه (كمثرى وتفاح) ينشط الأمعاء.",
+    "focus_tip_en": "Mixing fruits (Pear & Apple) activates digestion.",
+    "meals": [
+      {
+        "time_slot": "morning",
+        "type": "milk",
+        "title_ar": "رضاعة",
+        "title_en": "Milk"
+      },
+      {
+        "time_slot": "breakfast",
+        "type": "solid",
+        "recipe_id": 324,
+        "recipe_name_ar": "كمثرى وتفاح",
+        "recipe_name_en": "Pear & Apple",
+        "image": "assets/images/pear_apple.webp",
+        "portion_ar": "4 ملاعق",
+        "portion_en": "4 tsp",
+        "is_new_flavor": false
+      },
+      {
+        "time_slot": "lunch",
+        "type": "solid",
+        "recipe_id": 301,
+        "recipe_name_ar": "أرز وجزر",
+        "recipe_name_en": "Rice & Carrot",
+        "image": "assets/images/rice_carrot.webp",
+        "portion_ar": "4 ملاعق",
+        "portion_en": "4 tsp",
+        "is_new_flavor": false
+      }
+    ]
+  },
+  {
+    "day_number": 27,
+    "day_name_ar": "الخميس",
+    "day_name_en": "Thursday",
+    "focus_tip_ar": "الشوفان مع الكمثرى فطور صباحي لذيذ.",
+    "focus_tip_en": "Pear & Oats is a delicious breakfast.",
+    "meals": [
+      {
+        "time_slot": "morning",
+        "type": "milk",
+        "title_ar": "رضاعة",
+        "title_en": "Milk"
+      },
+      {
+        "time_slot": "breakfast",
+        "type": "solid",
+        "recipe_id": 325,
+        "recipe_name_ar": "كمثرى وشوفان",
+        "recipe_name_en": "Pear & Oats",
+        "image": "assets/images/pear_oats.webp",
+        "portion_ar": "4 ملاعق",
+        "portion_en": "4 tsp",
+        "is_new_flavor": false
+      },
+      {
+        "time_slot": "lunch",
+        "type": "solid",
+        "recipe_id": 5,
+        "recipe_name_ar": "بطاطا حلوة",
+        "recipe_name_en": "Sweet Potato",
+        "image": "assets/images/sweet_potato.webp",
+        "portion_ar": "4 ملاعق",
+        "portion_en": "4 tsp",
+        "is_new_flavor": false
+      }
+    ]
+  },
+  {
+    "day_number": 28,
+    "day_name_ar": "الجمعة",
+    "day_name_en": "Friday",
+    "focus_tip_ar": "صنف جديد: البازلاء (بروتين نباتي).",
+    "focus_tip_en": "New Item: Peas (Plant Protein).",
+    "meals": [
+      {
+        "time_slot": "morning",
+        "type": "milk",
+        "title_ar": "رضاعة",
+        "title_en": "Milk"
+      },
+      {
+        "time_slot": "breakfast",
+        "type": "solid",
+        "recipe_id": 1,
+        "recipe_name_ar": "بازلاء",
+        "recipe_name_en": "Peas",
+        "image": "assets/images/peas.webp",
+        "portion_ar": "2 ملعقة (تجربة)",
+        "portion_en": "2 tsp (Testing)",
+        "is_new_flavor": true
+      },
+      {
+        "time_slot": "lunch",
+        "type": "solid",
+        "recipe_id": 7,
+        "recipe_name_ar": "موز",
+        "recipe_name_en": "Banana",
+        "image": "assets/images/banana.webp",
+        "portion_ar": "3  ملاعق صغيرة",
+        "portion_en": "3 teaspoons",
+        "is_new_flavor": false
+      }
+    ]
+  }
+
+  ]
+}

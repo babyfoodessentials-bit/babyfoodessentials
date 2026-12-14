@@ -1,0 +1,274 @@
+{
+ "id": "plan_8_months",
+  "weekly_plan_id": "plan_8_months_v1",
+  "title_ar": "جدول الشهر الثامن",
+  "title_en": "8th Month Plan",
+  "age_group": "8_months",
+  "shopping_list_generation": {
+    "ingredients_ar": [ "أفوكادو", "قرع", "زبادي", "تمر", "شوفان", "لحم", "بطاطس", "أرز", "كينوا", "سالمون", "بيض" ],
+    "ingredients_en": [ "Avocado", "Pumpkin", "Yogurt", "Dates", "Oats", "Meat", "Potato", "Rice", "Quinoa", "Salmon", "Eggs" ]
+  },
+  "days": [
+    {
+      "day_number": 1,
+      "day_name_ar": "اليوم 1",
+      "day_name_en": "Day 1",
+      "meals": [
+        { "time_slot": "breakfast", "type": "solid", "recipe_id": 49, "recipe_name_ar": "أفوكادو وقرع", "recipe_name_en": "Avocado & Pumpkin", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" },
+        { "time_slot": "lunch", "type": "solid", "recipe_id": 147, "recipe_name_ar": "زبادي مع التمر والفول السوداني والشوفان", "recipe_name_en": "Yogurt w/ Dates, Peanuts & Oats", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" }
+      ]
+    },
+    {
+      "day_number": 2,
+      "day_name_ar": "اليوم 2",
+      "day_name_en": "Day 2",
+      "meals": [
+        { "time_slot": "breakfast", "type": "solid", "recipe_id": 68, "recipe_name_ar": "اليقطين والكمثرى والخوخ", "recipe_name_en": "Pumpkin, Pear & Peach", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" },
+        { "time_slot": "lunch", "type": "solid", "recipe_id": 277, "recipe_name_ar": "لحم وبطاطا وأرز", "recipe_name_en": "Meat, Potato & Rice", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" }
+      ]
+    },
+    {
+      "day_number": 4,
+      "day_name_ar": "اليوم 4",
+      "day_name_en": "Day 4",
+      "meals": [
+        { "time_slot": "breakfast", "type": "solid", "recipe_id": 324, "recipe_name_ar": "كمثرى وتفاح وشوفان", "recipe_name_en": "Pear, Apple & Oats", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" },
+        { "time_slot": "lunch", "type": "solid", "recipe_id": 431, "recipe_name_ar": "صفار بيض وبطاطس وكمون", "recipe_name_en": "Egg Yolk, Potato & Cumin", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" }
+      ]
+    },
+    {
+      "day_number": 5,
+      "day_name_ar": "اليوم 5",
+      "day_name_en": "Day 5",
+      "meals": [
+        { "time_slot": "breakfast", "type": "solid", "recipe_id": 902, "recipe_name_ar": "بروكلي وقرنبيط بالجبن", "recipe_name_en": "Broccoli & Cauliflower w/ Cheese", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" },
+        { "time_slot": "lunch", "type": "solid",  "recipe_id": 149, "recipe_name_ar": "شوفان باللوز والفراولة", "recipe_name_en": "Oats w/ Almonds & Strawberry", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" }
+      ]
+    },
+    {
+      "day_number": 6,
+      "day_name_ar": "اليوم 6",
+      "day_name_en": "Day 6",
+      "meals": [
+        { "time_slot": "breakfast", "type": "solid", "recipe_id": 242, "recipe_name_ar": "هريس البروكلي والكوسا", "recipe_name_en": "Broccoli & Zucchini Mash", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" },
+        { "time_slot": "lunch", "type": "solid", "recipe_id": 149, "recipe_name_ar": "شوفان باللوز والفراولة", "recipe_name_en": "Oats w/ Almonds & Strawberry", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" }
+      ]
+    },
+    {
+      "day_number": 7,
+      "day_name_ar": "اليوم 7",
+      "day_name_en": "Day 7",
+      "meals": [
+        { "time_slot": "breakfast", "type": "solid", "recipe_id": 73, "recipe_name_ar": "أفوكادو وموز", "recipe_name_en": "Avocado & Banana", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" },
+        { "time_slot": "lunch", "type": "solid", "recipe_id": 284, "recipe_name_ar": "سلمون وبطاطا", "recipe_name_en": "Salmon & Potato", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" }
+      ]
+    },
+    {
+      "day_number": 8,
+      "day_name_ar": "اليوم 8",
+      "day_name_en": "Day 8",
+      "meals": [
+        { "time_slot": "breakfast", "type": "solid", "recipe_id": 240, "recipe_name_ar": "شوفان بالتفاح والتين", "recipe_name_en": "Oats w/ Apple & Fig", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" },
+        { "time_slot": "lunch", "type": "solid", "recipe_id": 3048, "recipe_name_ar": "لحم وأرز وبازلاء", "recipe_name_en": "Meat, Rice, Carrots & Peas", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" }
+      ]
+    },
+    {
+      "day_number": 9,
+      "day_name_ar": "اليوم 9",
+      "day_name_en": "Day 9",
+      "meals": [
+        { "time_slot": "breakfast", "type": "solid", "recipe_id": 3045, "recipe_name_ar": "زبادي وشوفان وموز", "recipe_name_en": "Oats, Yogurt & Banana", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" },
+        { "time_slot": "lunch", "type": "solid", "recipe_id": 114, "recipe_name_ar": "بيض وبطاطس", "recipe_name_en": "Egg & Potato", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" }
+      ]
+    },
+    {
+      "day_number": 10,
+      "day_name_ar": "اليوم 10",
+      "day_name_en": "Day 10",
+      "meals": [
+        { "time_slot": "breakfast", "type": "solid", "recipe_id": 405, "recipe_name_ar": "زبادي وموز", "recipe_name_en": "Yogurt & Banana", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" },
+        { "time_slot": "lunch", "type": "solid", "recipe_id": 903, "recipe_name_ar": "دجاج وجزر وسبانخ", "recipe_name_en": "Chicken, Carrots & Spinach", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" }
+      ]
+    },
+    {
+      "day_number": 11,
+      "day_name_ar": "اليوم 11",
+      "day_name_en": "Day 11",
+      "meals": [
+        { "time_slot": "breakfast", "type": "solid", "recipe_id": 3041, "recipe_name_ar": "زبادي مع تفاح وشوفان", "recipe_name_en": "Yogurt w/ Apple & Oats", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" },
+        { "time_slot": "lunch", "type": "solid", "recipe_id": 904, "recipe_name_ar": "دجاج مع القرع والسبانخ", "recipe_name_en": "Chicken w/ Pumpkin & Spinach", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" }
+      ]
+    },
+    {
+      "day_number": 12,
+      "day_name_ar": "اليوم 12",
+      "day_name_en": "Day 12",
+      "meals": [
+        { "time_slot": "breakfast", "type": "solid", "recipe_id": 3045, "recipe_name_ar": "شوفان وزبادي وموز", "recipe_name_en": "Oats, Yogurt & Banana", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" },
+        { "time_slot": "lunch", "type": "solid", "recipe_id": 286, "recipe_name_ar": "سمك بلطي مع القرع العسلي", "recipe_name_en": "Tilapia w/ Pumpkin", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" }
+      ]
+    },
+    {
+      "day_number": 13,
+      "day_name_ar": "اليوم 13",
+      "day_name_en": "Day 13",
+      "meals": [
+        { "time_slot": "breakfast", "type": "solid", "recipe_id": 407 , "recipe_name_ar": "فراولة وموز وزبادي", "recipe_name_en": "Strawberry, Banana & Yogurt", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" },
+        { "time_slot": "lunch", "type": "solid", "recipe_id": 906, "recipe_name_ar": "سمك بلطي مع كوسا وأرز", "recipe_name_en": "Tilapia w/ Zucchini & Rice", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" }
+      ]
+    },
+    {
+      "day_number": 14,
+      "day_name_ar": "اليوم 14",
+      "day_name_en": "Day 14",
+      "meals": [
+        { "time_slot": "breakfast", "type": "solid", "recipe_id": 145, "recipe_name_ar": "شوفان وجوافه", "recipe_name_en": "Oats & Guava", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" },
+        { "time_slot": "lunch", "type": "solid", "recipe_id": 173, "recipe_name_ar": "لحم مفروم مع بطاطس", "recipe_name_en": "Minced Meat w/ Potato", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" }
+      ]
+    },
+    {
+      "day_number": 15,
+      "day_name_ar": "اليوم 15",
+      "day_name_en": "Day 15",
+      "meals": [
+        { "time_slot": "breakfast", "type": "solid", "recipe_id": 155, "recipe_name_ar": "مهروس الجوافة المشكل", "recipe_name_en": "Mixed Guava Puree", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" },
+        { "time_slot": "lunch", "type": "solid", "recipe_id": 401, "recipe_name_ar": "بيض مسلوق مع أرز وخضروات", "recipe_name_en": "Boiled Egg w/ Rice & Veggies", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" }
+      ]
+    },
+    {
+      "day_number": 16,
+      "day_name_ar": "اليوم 16",
+      "day_name_en": "Day 16",
+      "meals": [
+        { "time_slot": "breakfast", "type": "solid", "recipe_id": 83 , "recipe_name_ar": "شوفان بالتفاح ", "recipe_name_en": "Apple, Pear & Oatmeal", "portion_en": "3-4 tbsp" },
+        { "time_slot": "lunch", "type": "solid", "recipe_id":3064, "recipe_name_ar": "فاصوليا خضراء وبطاطس ولحم", "recipe_name_en": "Green Beans, Potato & Meat", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" }
+      ]
+    },
+    {
+      "day_number": 17,
+      "day_name_ar": "اليوم 17",
+      "day_name_en": "Day 17",
+      "meals": [
+        { "time_slot": "breakfast", "type": "solid", "recipe_id": 3062, "recipe_name_ar": " التفاح والتمر والشوفان", "recipe_name_en": "apple & Dates & Oats", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" },
+        { "time_slot": "lunch", "type": "solid", "recipe_id": 3064,"recipe_name_ar": "فاصوليا خضراء وبطاطس ولحم", "recipe_name_en": "Green Beans, Potato & Meat", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" }
+      ]
+    },
+    {
+      "day_number": 18,
+      "day_name_ar": "اليوم 18",
+      "day_name_en": "Day 18",
+      "meals": [
+        { "time_slot": "breakfast", "type": "solid", "recipe_id": 142, "recipe_name_ar": "زبادي وتين وسمسم مطحون", "recipe_name_en": "Yogurt, Fig & Ground Sesame", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" },
+        { "time_slot": "lunch", "type": "solid", "recipe_id": 3042, "recipe_name_ar": "بيض وبطاطا حلوة", "recipe_name_en": "Egg & Sweet Potato", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" }
+      ]
+    },
+    {
+      "day_number": 19,
+      "day_name_ar": "اليوم 19",
+      "day_name_en": "Day 19",
+      "meals": [
+        { "time_slot": "breakfast", "type": "solid", "recipe_id": 142, "recipe_name_ar": "زبادي وتين وسمسم مطحون", "recipe_name_en": "Yogurt, Fig & Ground Sesame", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" },
+        { "time_slot": "lunch", "type": "solid", "recipe_id": 293, "recipe_name_ar": "سالمون وأرز وبازلاء", "recipe_name_en": "Salmon, Rice & Peas", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" }
+      ]
+    },
+    {
+      "day_number": 20,
+      "day_name_ar": "اليوم 20",
+      "day_name_en": "Day 20",
+      "meals": [
+        { "time_slot": "breakfast", "type": "solid", "recipe_id": 3052, "recipe_name_ar": "خوخ وتفاح", "recipe_name_en": "Peach & Apple", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" },
+        { "time_slot": "lunch", "type": "solid", "recipe_id": 122, "recipe_name_ar": "عدس وبطاطا وأرز", "recipe_name_en": "Lentils, Potato & Rice", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" }
+      ]
+    },
+    {
+      "day_number": 21,
+      "day_name_ar": "اليوم 21",
+      "day_name_en": "Day 21",
+      "meals": [
+        { "time_slot": "breakfast", "type": "solid", "recipe_id": 50, "recipe_name_ar": "مانجو جزر ومكسرات", "recipe_name_en": "Mango, carrot & Nuts", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" },
+        { "time_slot": "lunch", "type": "solid", "recipe_id": 103, "recipe_name_ar": "دجاج وقرع", "recipe_name_en": "Chicken & Pumpkin", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" }
+      ]
+    },
+    {
+      "day_number": 22,
+      "day_name_ar": "اليوم 22",
+      "day_name_en": "Day 22",
+      "meals": [
+        { "time_slot": "breakfast", "type": "solid", "recipe_id": 76, "recipe_name_ar": "مانجو وموز", "recipe_name_en": "Mango & banana", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" },
+        { "time_slot": "lunch", "type": "solid", "recipe_id": 910, "recipe_name_ar": "دجاج مع أرز وخضروات", "recipe_name_en": "Chicken w/ Rice & Veggies", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" }
+      ]
+    },
+    {
+      "day_number": 23,
+      "day_name_ar": "اليوم 23",
+      "day_name_en": "Day 23",
+      "meals": [
+        { "time_slot": "breakfast", "type": "solid", "recipe_id": 144, "recipe_name_ar": "المشمش والتمرو الشوفان", "recipe_name_en": "Apricot, Date & Oat Mash", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" },
+        { "time_slot": "lunch", "type": "solid", "recipe_id": 911, "recipe_name_ar": "سالمون وأفوكادو وجزر", "recipe_name_en": "Salmon, Avocado & Carrots", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" }
+      ]
+    },
+    {
+      "day_number": 24,
+      "day_name_ar": "اليوم 24",
+      "day_name_en": "Day 24",
+      "meals": [
+        { "time_slot": "breakfast", "type": "solid", "recipe_id": 144, "recipe_name_ar": "شوفان مع التمر والمشمش المجفف", "recipe_name_en": "Oats w/ Dates & Dried Apricot", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" },
+        { "time_slot": "lunch", "type": "solid", "recipe_id": 28, "recipe_name_ar": "الدجاج مع القرع والسبانخ", "recipe_name_en": "Chicken w/ Pumpkin & Spinach", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" }
+      ]
+    },
+    {
+      "day_number": 25,
+      "day_name_ar": "اليوم 25",
+      "day_name_en": "Day 25",
+      "meals": [
+        { "time_slot": "breakfast", "type": "solid", "recipe_id": 157, "recipe_name_ar": "كينوا بالفواكه", "recipe_name_en": "Quinoa w/ Fruit", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" },
+        { "time_slot": "lunch", "type": "solid", "recipe_id": 913, "recipe_name_ar": "دجاج مع الجزر والبطاطس وزيت الزيتون", "recipe_name_en": "Chicken w/ Carrots, Potato & Olive Oil", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" }
+      ]
+    },
+    {
+      "day_number": 26,
+      "day_name_ar": "اليوم 26",
+      "day_name_en": "Day 26",
+      "meals": [
+        { "time_slot": "breakfast", "type": "solid", "recipe_id": 97, "recipe_name_ar": "كيوي مع  التفاح", "recipe_name_en": "Kiwi, Apple & Zucchini", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" },
+        { "time_slot": "lunch", "type": "solid", "recipe_id": 33, "recipe_name_ar": "بيض وأرز وخضروات", "recipe_name_en": "Rice with Egg & Veggies", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" }
+      ]
+    },
+    {
+      "day_number": 27,
+      "day_name_ar": "اليوم 27",
+      "day_name_en": "Day 27",
+      "meals": [
+        { "time_slot": "breakfast", "type": "solid", "recipe_id": 86, "recipe_name_ar": "كيوي مع الموز", "recipe_name_en": "Kiwi & Banana", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" },
+        { "time_slot": "lunch", "type": "solid", "recipe_id": 279, "recipe_name_ar": "لحم وجزر وكينوا", "recipe_name_en": "Meat, Carrots & Quinoa", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" }
+      ]
+    },
+    {
+      "day_number": 28,
+      "day_name_ar": "اليوم 28",
+      "day_name_en": "Day 28",
+      "meals": [
+        { "time_slot": "breakfast", "type": "solid", "recipe_id": 89, "recipe_name_ar": "البابايا والأرز", "recipe_name_en": "Papaya & Rice", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" },
+        { "time_slot": "lunch", "type": "solid", "recipe_id": 906, "recipe_name_ar": "سمك بلطي مع كوسا وأرز", "recipe_name_en": "Tilapia w/ Zucchini & Rice", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" }
+      ]
+    },
+    {
+      "day_number": 29,
+      "day_name_ar": "اليوم 29",
+      "day_name_en": "Day 29",
+      "meals": [
+        { "time_slot": "breakfast", "type": "solid", "recipe_id": 88, "recipe_name_ar": "موز وبابايا ", "recipe_name_en": "Papaya, Banana & Apple", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" },
+        { "time_slot": "lunch", "type": "solid", "recipe_id": 107, "recipe_name_ar": "دجاج مع الأرز والخضروات", "recipe_name_en": "Chicken w/ Rice & Veggies", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" }
+      ]
+    },
+    {
+      "day_number": 30,
+      "day_name_ar": "اليوم 30",
+      "day_name_en": "Day 30",
+      "meals": [
+        { "time_slot": "breakfast", "type": "solid", "recipe_id": 156, "recipe_name_ar": "كينوا مع الخوخ والتوت", "recipe_name_en": "Quinoa w/ Peach & Berries", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" },
+        { "time_slot": "lunch", "type": "solid", "recipe_id": 201, "recipe_name_ar": "العدس والخضروات", "recipe_name_en": "Lentil Vegetable Soup", "portion_ar": "3-4 ملاعق", "portion_en": "3-4 tbsp" }
+      ]
+    }
+  ]
+}
