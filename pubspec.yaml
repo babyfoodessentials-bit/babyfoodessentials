@@ -27,21 +27,21 @@ dependencies:
 dev_dependencies:
   flutter_launcher_icons: ^0.13.1
   flutter_native_splash: ^2.4.0
-
-
-flutter_native_splash:
-  color: "#FFFFFF" # لون خلفية الشاشة
-  image: "assets/logo.png" # اللوجو الخاص بك
-  android_12:
-    image: "assets/logo.png"
-
   flutter_test:
     sdk: flutter
   flutter_lints: ^2.0.0
 
+
+flutter_native_splash:
+  color: "#FFFFFF" # لون خلفية الشاشة
+  image: "assets/images/icon.png"
+  ios: true
+  android_12:
+    image: "assets/images/icon.png"
+
 flutter_icons:
   android: true
-  ios: false
+  ios: true
   image_path: "assets/images/icon.png"
 
 flutter: # تأكدي أن كلمة assets تابعة لـ flutter (بمسافتين بادئة)
@@ -54,6 +54,7 @@ flutter: # تأكدي أن كلمة assets تابعة لـ flutter (بمسافت
 flutter_launcher_icons:
   android: true
   ios: true
+  remove_alpha_ios: true
   web: true # هذا سيقوم بتحديث مجلد web تلقائياً
   image_path: "assets/images/icon.png"
   adaptive_icon_background: "#ffffff"

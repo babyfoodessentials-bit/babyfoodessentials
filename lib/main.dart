@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'subscription.dart';
 import 'recipes.dart';
+import 'dart:io';
 import 'growth.dart';
 import 'meal_plans_view.dart';
 import 'update_checker.dart'; // ✅ import جديد
@@ -15,9 +16,19 @@ void main() async {
 
   if (!kIsWeb) {
     await Purchases.setLogLevel(LogLevel.debug);
-    PurchasesConfiguration configuration =
-        PurchasesConfiguration("goog_JogrtYhPGtDmJEoLASCndFhsJvj");
-    await Purchases.configure(configuration);
+
+    PurchasesConfiguration? configuration;
+    if (defaultTargetPlatform == TargetPlatform.android) {
+      configuration =
+          PurchasesConfiguration("goog_JogrtYhPGtDmJEoLASCndFhsJvj");
+    } else if (defaultTargetPlatform == TargetPlatform.iOS) {
+      configuration =
+          PurchasesConfiguration("appl_HxgnJeovZaUDHkGZvILsjdatJVL");
+    }
+
+    if (configuration != null) {
+      await Purchases.configure(configuration);
+    }
   }
 
   runApp(DrRehamApp());
